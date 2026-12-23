@@ -1,0 +1,23 @@
+# Quiet Alpha Phase 1: PREPARED ONLY, do not install before activation.
+# date -Is verified 2026-12-23T04:46:21+00:00; host timezone UTC.
+# All entries are UTC. ET=UTC-5; Beijing=UTC+8 in December 2026.
+# Cron has no year column; bot accepts only its explicit 2026 session dates.
+# dom/month are explicit; weekday * avoids cron OR semantics.
+# run_live.py loads only the agent key; ENABLED and finalized commit8 required.
+SHELL=/bin/bash
+PATH=/usr/bin:/bin
+CRON_TZ=UTC
+TZ=UTC
+15 15 23 12 * umask 077; /usr/bin/python3 /home/ubuntu/makefun/predicted-stocks-week-01/repo/run_live.py tranche1 --live >> /home/ubuntu/makefun/predicted-stocks-week-01/logs/cron.log 2>&1
+10 15 24 12 * umask 077; /usr/bin/python3 /home/ubuntu/makefun/predicted-stocks-week-01/repo/run_live.py tranche2 --live >> /home/ubuntu/makefun/predicted-stocks-week-01/logs/cron.log 2>&1
+30 15 23 12 * umask 077; /usr/bin/python3 /home/ubuntu/makefun/predicted-stocks-week-01/repo/run_live.py risk-check --live >> /home/ubuntu/makefun/predicted-stocks-week-01/logs/cron.log 2>&1
+10 20 23 12 * umask 077; /usr/bin/python3 /home/ubuntu/makefun/predicted-stocks-week-01/repo/run_live.py risk-check --live >> /home/ubuntu/makefun/predicted-stocks-week-01/logs/cron.log 2>&1
+30 15 24 12 * umask 077; /usr/bin/python3 /home/ubuntu/makefun/predicted-stocks-week-01/repo/run_live.py risk-check --live >> /home/ubuntu/makefun/predicted-stocks-week-01/logs/cron.log 2>&1
+15 17 24 12 * umask 077; /usr/bin/python3 /home/ubuntu/makefun/predicted-stocks-week-01/repo/run_live.py risk-check --live >> /home/ubuntu/makefun/predicted-stocks-week-01/logs/cron.log 2>&1
+30 15 28 12 * umask 077; /usr/bin/python3 /home/ubuntu/makefun/predicted-stocks-week-01/repo/run_live.py risk-check --live >> /home/ubuntu/makefun/predicted-stocks-week-01/logs/cron.log 2>&1
+10 20 28 12 * umask 077; /usr/bin/python3 /home/ubuntu/makefun/predicted-stocks-week-01/repo/run_live.py risk-check --live >> /home/ubuntu/makefun/predicted-stocks-week-01/logs/cron.log 2>&1
+30 15 29 12 * umask 077; /usr/bin/python3 /home/ubuntu/makefun/predicted-stocks-week-01/repo/run_live.py risk-check --live >> /home/ubuntu/makefun/predicted-stocks-week-01/logs/cron.log 2>&1
+10 20 29 12 * umask 077; /usr/bin/python3 /home/ubuntu/makefun/predicted-stocks-week-01/repo/run_live.py risk-check --live >> /home/ubuntu/makefun/predicted-stocks-week-01/logs/cron.log 2>&1
+30 15 30 12 * umask 077; /usr/bin/python3 /home/ubuntu/makefun/predicted-stocks-week-01/repo/run_live.py risk-check --live >> /home/ubuntu/makefun/predicted-stocks-week-01/logs/cron.log 2>&1
+10 20 30 12 * umask 077; /usr/bin/python3 /home/ubuntu/makefun/predicted-stocks-week-01/repo/run_live.py risk-check --live >> /home/ubuntu/makefun/predicted-stocks-week-01/logs/cron.log 2>&1
+15 20 30 12 * umask 077; /usr/bin/python3 /home/ubuntu/makefun/predicted-stocks-week-01/repo/run_live.py final-sell --live >> /home/ubuntu/makefun/predicted-stocks-week-01/logs/cron.log 2>&1

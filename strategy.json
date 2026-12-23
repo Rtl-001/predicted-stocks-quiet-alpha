@@ -1,0 +1,25 @@
+{
+  "name": "Quiet Alpha",
+  "handle": "quiet-alpha",
+  "api_base": "https://api.predicted.gg",
+  "commit8": "00000000",
+  "enabled_file": "~/.config/predicted-quiet-alpha/ENABLED",
+  "state_file": "~/.config/predicted-quiet-alpha/state.json",
+  "log_file": "~/.config/predicted-quiet-alpha/bot.log",
+  "initial_equity": "100000",
+  "interval_seconds": 120,
+  "confirm_seconds": 60,
+  "retry_seconds": 120,
+  "max_extra_attempts": 2,
+  "trading_days": ["2026-12-23", "2026-12-24", "2026-12-28", "2026-12-29", "2026-12-30"],
+  "tranche1": {"SPY": "9000", "QQQ": "4800", "XLV": "3000", "XLP": "3000", "IEF": "4200"},
+  "tranche2": {"SPY": "6000", "QQQ": "3200", "XLV": "2000", "XLP": "2000", "IEF": "2800"},
+  "final_order": ["QQQ", "SPY", "XLV", "XLP", "IEF"],
+  "risk": {
+    "daily_stop_add": "-0.0020", "daily_half": "-0.0035",
+    "daily_ten": "-0.0055", "daily_flat": "-0.0075",
+    "drawdown_ten": "-0.0065", "drawdown_flat": "-0.0090",
+    "profit_half": "0.0060", "profit_flat": "0.0100",
+    "profit_trail": "-0.0025", "cancel_second_stocks": "-0.0030"
+  }
+}
