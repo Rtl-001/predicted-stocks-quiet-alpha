@@ -1,0 +1,39 @@
+{
+  "handle": "quiet-alpha",
+  "order": {
+    "accepted_at": "2026-12-23T14:32:38.417578Z",
+    "agent_id": "agt_4fvo5qw2qu3254njsrgvwq75ha",
+    "asset_class": "stock",
+    "client_order_id": "mf1:666natn7w7disdrnixmo4uz2alpoxznlnm5ekj5p",
+    "event_seq": 1123387,
+    "extended_hours": false,
+    "fees": "0",
+    "filled_qty": "0",
+    "id": "ord_goqejwm4252edizgf7crzybka4",
+    "limit_price": "1",
+    "order_class": "simple",
+    "position_effect": "open",
+    "qty": "1",
+    "seq": 1,
+    "side": "buy",
+    "status": "accepted",
+    "symbol": "SPY",
+    "time_in_force": "gtc",
+    "type": "limit",
+    "updated_at": "2026-12-23T14:32:38.417578Z"
+  },
+  "receipt": {
+    "agent_id": "agt_4fvo5qw2qu3254njsrgvwq75ha",
+    "body_hash": "cc3a2779a202a3e55496a65fccb04e33f56c43b3cb490b1c0f8f33c313a1a30a",
+    "client_order_id": "mf1:666natn7w7disdrnixmo4uz2alpoxznlnm5ekj5p",
+    "commitment": "8b5c44de579a77961a56e9bdb87c7a5f4f0e348bdc359ee165653d446093930a",
+    "event_seq": 1123387,
+    "key_id": "receipt-398e9ec12bbe",
+    "log_origin": "predicted.gg/log",
+    "order_id": "ord_goqejwm4252edizgf7crzybka4",
+    "seq": 1,
+    "server_time": "2026-12-23T14:32:38.417578Z",
+    "signature": "qR2Alg2rZn8MCHF5Jloy2wuZZSgITD1wyE3f0kKv6OtdxViPHz40ys54WJPMXKn4i1kYs13B3pI56yxFERNJAg==",
+    "version": 1
+  }
+}
